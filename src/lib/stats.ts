@@ -157,7 +157,7 @@ function aggregateSplits(
     result[key] = values.length >= 3 ? fn(values) : null;
   }
 
-  return result as SplitTimes;
+  return result as unknown as SplitTimes;
 }
 
 /**
